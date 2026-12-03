@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PCB Student Hub</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><div class="brand"><img class="brand-logo" src="assets/kent-jasper-logo.png" alt="Kent Jasper logo"><span><b>PCB Student Hub</b><small>Interactive mobile prototype</small></span></div><span class="tag">10 SCREEN DEMO</span></header>
+<main><aside><h4>SCREENS</h4><nav id="nav"></nav><p class="note">Demo student<br><b>Kent Jasper</b><br>BSIT · 2nd Year</p></aside>
+<section><div class="heading"><div><small>LIVE PREVIEW</small><h1 id="heading">Splash Screen</h1></div><div><button id="prev">←</button> <button id="next">→</button></div></div>
+<div class="phone"><div class="status"><span>9:41</span><span>●●● ▰</span></div><div id="screen"></div><div class="homebar"></div></div><p class="hint">Use the screen list or buttons to explore the prototype.</p></section>
+<aside class="ref"><h4>YOUR REFERENCE IMAGE</h4><img src="assets/reference-design.png" alt="Original PCB Student Hub 10 screen reference"><small>Your uploaded design is included in this package.</small></aside></main><script src="script.js"></script></body></html>
